@@ -1,0 +1,4 @@
+../Src/usart.c:32:6:MX_USART2_UART_Init	2
+../Src/usart.c:63:6:MX_USART3_UART_Init	2
+../Src/usart.c:94:6:HAL_UART_MspInit	5
+../Src/usart.c:169:6:HAL_UART_MspDeInit	3

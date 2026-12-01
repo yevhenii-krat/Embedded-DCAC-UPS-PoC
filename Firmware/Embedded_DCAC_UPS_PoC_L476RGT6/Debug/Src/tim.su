@@ -1,0 +1,4 @@
+../Src/tim.c:30:6:MX_TIM1_Init	112	static
+../Src/tim.c:109:6:HAL_TIM_Base_MspInit	24	static
+../Src/tim.c:128:6:HAL_TIM_MspPostInit	48	static
+../Src/tim.c:167:6:HAL_TIM_Base_MspDeInit	16	static
